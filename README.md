@@ -1,9 +1,17 @@
+## Built for Praktikiq 🚀
 
-![Uploading image.png…]()
+I built **ElektroLab** specifically for **Praktikiq**, a vocational training and practical skill-verification startup that I co-developed with my team. In December 2026, we pitched Praktikiq at an Ideathon in Baku and won **2nd place** for our vision of modernizing vocational education in Azerbaijan.
 
+### What is Praktikiq?
+In vocational education, theory alone isn't enough—students need hands-on practice, and employers need proof that graduates can actually do the work. **Praktikiq** bridges that gap by combining:
+- **FIN/ID single-specialty registration** to track each student's verified learning path.
+- **Interactive virtual simulations** (like ElektroLab) so students can practice safely without being limited by expensive physical lab equipment.
+- **AI-powered result verification** that evaluates practical tasks and generates a verified, QR-coded graduate passport.
 
+### Why I Built ElektroLab
+For my part of the project, I wanted to create a realistic, browser-based 3D lab where students in **Electronics, Robotics, Energy, and Industrial IoT** can actually build circuits, use a virtual multimeter and oscilloscope, and troubleshoot real-world faults—right from their browser. It serves as the hands-on core of the Praktikiq platform.
 
-
+🔗 **Live Demo (Praktikiq):** [praktiq.vercel.app](https://praktiq.vercel.app)
 
 # ElektroLab — Virtual Peşə Laboratoriyası (3D)
 
